@@ -84,12 +84,12 @@ audio.addEventListener("timeupdate" , () => {
     progressBar.value = Math.floor(audio.currentTime);
 });
 
-progressBar.addEventListener("click", () => {
+progressBar.addEventListener("input", () => {
     currentTime.textContent = progressBar.value;
     audio.currentTime = progressBar.value;
 });
 
-volumeBar.addEventListener("click" , (e) => {
+volumeBar.addEventListener("input" , (e) => {
     value = e.target.value;
 
     volumeBar.value = value;
