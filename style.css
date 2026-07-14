@@ -1,0 +1,64 @@
+body {
+    padding-bottom: 30px;
+    padding-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    min-height: 100vh;
+}
+body::-webkit-scrollbar {
+  display: none;
+}
+.container{
+    width: 20%;
+    padding: 0;
+    margin: 0px;
+}
+
+li.playing{
+    background-color: #0b5eb7;
+    color: #fff;
+}
+
+.repeat {
+    background-color: #0b5eb7 !important; 
+    color: #fff !important;
+}
+
+.no-shadow {
+  box-shadow: none !important;
+}
+
+.volume-container {
+    max-width: 60%;
+}
+
+
+/* Responsive tasarım */
+
+ @media screen and (max-width: 1024px) {
+     .container {
+        width: 35%;
+    }
+    .volume-container {
+        max-width: 60%;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .container {
+        width: 50%;
+    }
+    .volume-container {
+        max-width: 60%;
+    }
+}
+    
+@media screen and (max-width: 480px) {
+    .container {
+        width: 75%;
+    }
+    .volume-container {
+        max-width: 60%;
+    }
+} 
